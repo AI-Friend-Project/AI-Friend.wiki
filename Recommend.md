@@ -33,3 +33,9 @@ def key_bert(user_id, database, model_ST, model_W2V, category):
 [주제별 텍스트 일상 대화 데이터](https://aihub.or.kr/aihubdata/data/view.do?currMenu=115&topMenu=100&aihubDataSe=realm&dataSetSn=543)
 
 # Adding Category
+```python
+def KoGPT(...):
+...
+   db.collection("fav").document(bert_keyword).update({"users": firestore.ArrayUnion([email])})
+```
+Update users list in firebase `fav > category(_bert_keyword_)`
