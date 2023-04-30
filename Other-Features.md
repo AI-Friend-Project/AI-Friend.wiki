@@ -73,6 +73,14 @@ binding.btnViewMore.setOnClickListener{
 ```
 Run functions `getFavUsers()`, `joinFriendList(...)`, `exceptMyFriend(...)`, `makeUsersRecyclerView(...)` and `saveItemList(...)` to get users list who are not friend with this user.
 
+And shows users list by `mainUserRecyclerView` from `UserAdapter`
+```kotlin
+binding.mainUsersRecyclerView.adapter = UserAdapter(this, itemList)
+```
+### UserAdapter.kt
+if click `requestBtn`, run `request(email.toString())` to send and `favDetailActivity.getFavUsers()` to update users list.
+
+
 ## BoardViewActivity.kt
 
 ## BoardWritingActivity.kt
