@@ -120,12 +120,25 @@ intent.setDataAndType(
 > If clicks `menu_writing`, when title and content isn't empty, the post is uploaded.
 
 To save and upload the post, runs function `saveWriting()`.
-In `saveWriting()`, mapping data about the post.
+In `saveWriting()`, maps data about the post.
 > If `binding.writingImage.drawable != null`, runs `uploadImage(...)`.    
 > Else, there is no need to save image.
  
 To save image in storage, get the post's docId and it is be image's reference in storage.
 
 # Making Friend
+## UserAdapter.kt
+In FavdetailActivity.kt and FriendViewActivity.kt, user can request to be friend to other users.
+When user click button `requestBtn`, runs `request(...)`.
+Saves each other's email to `user > email > request` both users' collection.
+And sends notification message to user who get request.
+The user can accept request in notification screen from `MainActivity`.
+
+### MainActivity.kt
+
+
+## UserMoreAdapter.kt
+It works same in UserAdapter.kt.
 
 # Notification
+
