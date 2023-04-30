@@ -20,7 +20,7 @@
 1. [Join-in & Log-in](https://github.com/AI-Friend-Project/AI-Friend/wiki/Other-Features#join-in--log-in)
 2. [Writing Board](https://github.com/AI-Friend-Project/AI-Friend/wiki/Other-Features#writing-board)
 3. [Making Friend](https://github.com/AI-Friend-Project/AI-Friend/wiki/Other-Features#making-friend)
-4. Notification
+4. [Notification](https://github.com/AI-Friend-Project/AI-Friend/wiki/Other-Features#notification)
 
 ## Server
 
