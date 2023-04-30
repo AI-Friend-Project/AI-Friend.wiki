@@ -53,6 +53,24 @@ class Tab2Adapter(val context: Context, val itemList: List<FavData>):
 ```
 
 ## FavDeatailActivity.kt
+It shows board's main screen with recent 4 posts and users who can enter that board -it means that have same interest-.
+
+Save board's name to `favName` by intent.
+```kotlin
+val intent = Intent(this, BoardViewActivity::class.java)
+        intent.putExtra("favName", favName)
+        val intent2 = Intent(this, FriendViewActivity::class.java)
+        intent2.putExtra("favName", favName)
+```
+And move activity when click `btnViewMore` or `btnFriendMore`.
+```kotlin
+binding.btnViewMore.setOnClickListener{
+            startActivity(intent)
+        }
+        binding.btnFriendMore.setOnClickListener{
+            startActivity(intent2)
+        }
+```
 
 ## BoardViewActivity.kt
 
