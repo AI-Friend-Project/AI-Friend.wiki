@@ -6,7 +6,7 @@
 5. Marketing
 
 # Guide & API Documentation
-## Chatting
+## [Chatting](https://github.com/AI-Friend-Project/AI-Friend/wiki/Chatting)
 1. GPT-2
 2. with AI
 3. with Friends
