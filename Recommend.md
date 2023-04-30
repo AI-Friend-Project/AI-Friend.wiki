@@ -33,7 +33,7 @@ Finally. It returns `max_ctg` that has the highest similarity of user's keywords
 [주제별 텍스트 일상 대화 데이터](https://aihub.or.kr/aihubdata/data/view.do?currMenu=115&topMenu=100&aihubDataSe=realm&dataSetSn=543)
 
 # Adding Category
-Get `max_ctg` to `bert_keyword` from function `keybert`.
+Get `max_ctg` to `bert_keyword` from function `key_bert`.
 
 ```python
 bert_keyword = key_bert(uid, db, model_ST, model_W2V, category)
