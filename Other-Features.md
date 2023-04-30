@@ -34,6 +34,8 @@ If it `isSuccessful` to join-in, run
 
 >and `notiCreate(email)` to create user's `notification` collection in `user`.
 
+***
+
 # Writing Board
 ## Tab2.kt
 
