@@ -11,7 +11,7 @@ pip3 install konlpy
 pip3 install soynlp
 ```
 
-Get _keyword_mmr_ to use.
+Get `keyword_mmr` to use.
 ```python
 def key_bert(user_id, database, model_ST, model_W2V, category):
 ...
@@ -33,7 +33,7 @@ Finally. It returns `max_ctg` that has the highest similarity of user's keywords
 [주제별 텍스트 일상 대화 데이터](https://aihub.or.kr/aihubdata/data/view.do?currMenu=115&topMenu=100&aihubDataSe=realm&dataSetSn=543)
 
 # Adding Category
-Get _max_ctg_ to _bert_keyword_ from function _keybert_.
+Get `max_ctg` to `bert_keyword` from function `keybert`.
 
 Update users list in firebase `fav > category(bert_keyword)`.
 
