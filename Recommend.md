@@ -21,9 +21,9 @@ def key_bert(user_id, database, model_ST, model_W2V, category):
 ## How to work
 > First. Cut the keywords that get from Keybert into spaces.
 
-> Second. Check the words in the trained model.
+> Second. Check the words are in the trained model.
 
-> Third. "max_score = 0.79999" Set the minimum score that considered similarity between the word and the category. The higher score has more similarity.
+> Third. ``max_score = 0.79999`` Set the minimum score that considered similarity between the word and the category. The higher score has more similarity.
 
 > Fourth. Calculate similarity using Word2Vec.
 
