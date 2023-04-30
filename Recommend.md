@@ -1,6 +1,8 @@
 # KeyBERT
 
 # Word2Vec
+We use this W2V model to calculate similarity between keywords from user's chat and categories.
+And it returns _max_ctg_ that has the largest similarity above 0.8.
 ## Guide
 Install konlpy and soynlp
 
