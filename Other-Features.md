@@ -88,19 +88,27 @@ They are shown on `moreBoardRecyclerView` from BoardAdapter`.
 binding.moreBoardRecyclerView.adapter = BoardAdapter(this, itemSort)
 ```
 ### BoardAdpater.kt
-If user click item, puts information about that post to intent, and sends and calls `ViewDetailActivity` to open the post.
+If user click item, puts information about that post to intent, and calls `ViewDetailActivity` to open the post sending intent.
 ```kotlin
 holder.itemView.setOnClickListener{
             val intent = Intent(holder.itemView?.context, ViewDetailActivity::class.java)
             intent.putExtra("title", itemList[position].title)
-            intent.putExtra("email", itemList[position].email)
-            intent.putExtra("name", itemList[position].name)
-            intent.putExtra("date", itemList[position].time)
-            intent.putExtra("content", itemList[position].content)
-            intent.putExtra("docId", itemList[position].docId)
-            intent.putExtra("favName", itemList[position].favName)
+            ...
             ContextCompat.startActivity(holder.itemView.context, intent, null)
         }
 ```
+## ViewDetailActivity.kt
+Recieves intent about the post from `BoardAdapter` and shows on layout.
+If the post has image, it gets image from firebase storage using image's reference. 
+```kotlin
+val imgRef = MyApplication.storage.reference.child("images/${docId}.jpg")
+```
+> If the post is that user's, the `addFriendBtn` isn't activated.
+
+> If it isn't, the button is activated and user can request writer for a friend.
+
+>> Also, it shows different popup message when already request.
+
+>> If already they are friend, user can start chats with writer.
 
 ## BoardWritingActivity.kt
