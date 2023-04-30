@@ -11,7 +11,7 @@
 2. with AI
 3. with Friends
 
-## [Recommend](https://github.com/AI-Friend-Project/AI-Friend/wiki/Recommend#word2vec)
+## [Recommend](https://github.com/AI-Friend-Project/AI-Friend/wiki/Recommend)
 1. KeyBERT
 2. [Word2Vec](https://github.com/AI-Friend-Project/AI-Friend/wiki/Recommend#word2vec)
 3. [Adding Category](https://github.com/AI-Friend-Project/AI-Friend/wiki/Recommend#adding-category)
