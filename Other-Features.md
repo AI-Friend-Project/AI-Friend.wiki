@@ -145,5 +145,5 @@ It works same in UserAdapter.kt.
 Get items from `user > email > notification` collection.    
 And it shows on `notiRecyclerView` from `NotificationAdapter`.
 ### NotificationAdapter.kt
-User can accept this `notification` layout. It click `acceptBtn`, update requester and accepter each other's email to both's `user > email > friend` field. And delete that notification by deleting message from collection. Also sends two user a message about now they are friend.
+User can accept this `notification` layout. If click `acceptBtn`, updates requester and accepter each other's email to both's `user > email > friend` field. And delete that notification by deleting message from collection. Also sends two users a message about now they are friend.
 
