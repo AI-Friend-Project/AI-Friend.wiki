@@ -25,7 +25,7 @@
 ## Server
 
 ## Firebase
-1. Guide
+1. Starting Guide
 2. AI chat
 3. Board
 4. ChatRoomList
