@@ -42,4 +42,4 @@ def KoGPT(...):
 ...
    db.collection("fav").document(bert_keyword).update({"users": firestore.ArrayUnion([email])})
 ```
-
+Now, user can enter the new category board.
