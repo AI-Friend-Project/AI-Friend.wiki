@@ -1,5 +1,5 @@
 # [AI Frined](https://github.com/AI-Friend-Project/AI-Friend/wiki)
-1. AI Frined
+1. [AI Frined](https://github.com/AI-Friend-Project/AI-Friend/wiki#ai-friend)
 2. What is AI Friend?
 3. App flow
 4. Key features
