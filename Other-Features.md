@@ -38,6 +38,9 @@ If it `isSuccessful` to join-in, run
 
 # Writing Board
 ## Tab2.kt
+It shows the board list about user's interests by `tab2Recyclerview` from `Tab2Adapter`.
+
+If user clicks recycler's item, go to `FavdetailActivity`, sending clicked board's name by intent.
 
 ## FavDeatailActivity.kt
 
