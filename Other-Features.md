@@ -33,3 +33,12 @@ If it `isSuccessful` to join-in, run
 >`documentCreate(email)` to create user's document in `user` collection,
 
 >and `notiCreate(email)` to create user's `notification` collection in `user`.
+
+# Writing Board
+## Tab2.kt
+
+## FavDeatailActivity.kt
+
+## BoardViewActivity.kt
+
+## BoardWritingActivity.kt
