@@ -14,7 +14,7 @@
 ## Recommend
 1. KeyBERT
 2. [Word2Vec](https://github.com/AI-Friend-Project/AI-Friend/wiki/Recommend#word2vec)
-3. Adding Category
+3. [Adding Category](https://github.com/AI-Friend-Project/AI-Friend/wiki/Recommend#adding-category)
 
 ## Other Features
 1. Join-in & Log-in
