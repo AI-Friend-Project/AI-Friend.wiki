@@ -19,15 +19,15 @@ def key_bert(user_id, database, model_ST, model_W2V, category):
 ```
 
 ## How to work
-> First. Cut the keywords that get from Keybert into spaces.
+First. Cut the keywords that get from Keybert into spaces.
 
-> Second. Check the words are in the trained model.
+Second. Check the words are in the trained model.
 
-> Third. Set ``max_score = 0.79999`` to find the largest similarity above 0.8. The high score means it has large similarity.
+Third. Set ``max_score = 0.79999`` to find the largest similarity above 0.8. The high score means it has large similarity.
 
-> Fourth. Calculate similarity using `model_W2V`.
+Fourth. Calculate similarity using `model_W2V`.
 
-> Finally. It returns `max_ctg` that has the highest similarity of user's keywords.
+Finally. It returns `max_ctg` that has the highest similarity of user's keywords.
 
 ## Dataset
 [주제별 텍스트 일상 대화 데이터](https://aihub.or.kr/aihubdata/data/view.do?currMenu=115&topMenu=100&aihubDataSe=realm&dataSetSn=543)
