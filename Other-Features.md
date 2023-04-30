@@ -78,8 +78,7 @@ And shows users list by `mainUserRecyclerView` from `UserAdapter`
 binding.mainUsersRecyclerView.adapter = UserAdapter(this, itemList)
 ```
 ### UserAdapter.kt
-if click `requestBtn`, run `request(email.toString())` to send and `favDetailActivity.getFavUsers()` to update users list.
-
+If click `requestBtn`, run `request(email.toString())` to send request and `favDetailActivity.getFavUsers()` to update users list.
 
 ## BoardViewActivity.kt
 
