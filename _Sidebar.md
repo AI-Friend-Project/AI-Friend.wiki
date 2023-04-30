@@ -1,5 +1,5 @@
 # AI Friend
-1. [AI Frined](https://github.com/AI-Friend-Project/AiFriendClient/wiki#ai-friend)
+1. AI Frined
 2. What is AI Friend?
 3. App flow
 4. Key features
@@ -7,13 +7,13 @@
 
 # Guide & API Documentation
 ## Chatting
-1. [GPT-2](https://github.com/AI-Friend-Project/AiFriendClient/wiki/Chatting#gpt-2)
-2. [with AI](https://github.com/AI-Friend-Project/AiFriendClient/wiki/Chatting#with-ai)
+1. GPT-2
+2. with AI
 3. with Friends
 
 ## Recommend
-1. [KeyBERT](https://github.com/AI-Friend-Project/AiFriendClient/wiki/Recommend#keybert)
-2. [Word2Vec](https://github.com/AI-Friend-Project/AiFriendClient/wiki/Recommend#word2vec)
+1. KeyBERT
+2. Word2Vec
 3. Adding Category
 
 ## Other Features
