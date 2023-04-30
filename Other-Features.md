@@ -128,17 +128,22 @@ To save image in storage, get the post's docId and it is be image's reference in
 
 # Making Friend
 ## UserAdapter.kt
-In FavdetailActivity.kt and FriendViewActivity.kt, user can request to be friend to other users.
-When user click button `requestBtn`, runs `request(...)`.
-Saves each other's email to `user > email > request` both users' collection.
-And sends notification message to user who get request.
+In FavdetailActivity.kt and FriendViewActivity.kt, user can request to be friend to other users.    
+When user click button `requestBtn`, runs `request(...)`.    
+Saves each other's email to `user > email > request` both users' collection.    
+And sends notification message to user who get request.    
 The user can accept request in notification screen from `MainActivity`.
 
 ### MainActivity.kt
-
+The button is on side of action bar. If clicks, it starts `NotificationActivity`.
 
 ## UserMoreAdapter.kt
 It works same in UserAdapter.kt.
 
 # Notification
+## NotificationActivity.kt
+Get items from `user > email > notification` collection.    
+And it shows on `notiRecyclerView` from `NotificationAdapter`.
+### NotificationAdapter.kt
+User can accept this `notification` layout. It click `acceptBtn`, update requester and accepter each other's email to both's `user > email > friend` field. And delete that notification by deleting message from collection. Also sends two user a message about now they are friend.
 
