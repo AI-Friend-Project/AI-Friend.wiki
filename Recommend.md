@@ -11,6 +11,8 @@ pip3 install konlpy
 pip3 install soynlp
 ```
 
+***
+
 ```python
 def key_bert(user_id, database, model_ST, model_W2V, category)
 ```
