@@ -24,7 +24,7 @@
 
 ## Server
 
-## Firebase
+## [Firebase](https://github.com/AI-Friend-Project/AI-Friend/wiki/Firebase)
 1. Starting Guide
 2. AI chat
 3. Board
