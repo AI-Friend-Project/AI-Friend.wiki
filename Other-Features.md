@@ -110,4 +110,17 @@ User can write post with image, and upload.
 There are three action bar menus.
 > If clicks `home`, is go back.    
 > If clicks `menu_image`, user can open gallery and select an image which user wants to upload.    
+```kotlin
+val intent = Intent(Intent.ACTION_PICK)
+intent.setDataAndType(
+    MediaStore.Images.Media.EXTERNAL_CONTENT_URI,
+    "image/*"
+)
+```
 > If clicks `menu_writing`, when title and content isn't empty, the post is uploaded.
+
+To save and upload the post, runs function `saveWriting()`.
+In `saveWriting()`, mapping data about the post.
+> If `binding.writingImage.drawable != null`, upload image to storage by `uploadImage(it.id)`.    
+> Else, there is no need to save image.
+ 
