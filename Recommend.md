@@ -1,5 +1,7 @@
 # KeyBERT
 
+***
+
 # Word2Vec
 We use this W2V model to calculate similarity between keywords from user's chat and categories.
 And it returns _max_ctg_ that has the largest similarity above 0.8.
@@ -36,6 +38,8 @@ Finally. It returns `max_ctg` that has the highest similarity of user's keywords
 
 ## Dataset
 [주제별 텍스트 일상 대화 데이터](https://aihub.or.kr/aihubdata/data/view.do?currMenu=115&topMenu=100&aihubDataSe=realm&dataSetSn=543)
+
+***
 
 # Adding Category
 Get `max_ctg` to `bert_keyword` from function `key_bert`.
