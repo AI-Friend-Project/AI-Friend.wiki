@@ -13,6 +13,8 @@ pip3 install soynlp
 
 ```python
 def key_bert(user_id, database, model_ST, model_W2V, category)
+...
+    keyword_mmr = mmr(doc_embedding, candidate_embeddings, candidates, top_n=5, diversity=0.7)
 ```
 
 ## Dataset
