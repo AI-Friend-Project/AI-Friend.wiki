@@ -92,6 +92,8 @@ holder.itemView.setOnClickListener{
             ContextCompat.startActivity(holder.itemView.context, intent, null)
         }
 ```
+There are two option menus to click. One is finish this activity and go back previous page. The other is `menu_add`, it runs `writing()` and go to `BoardWritingActivity` with intent.
+
 ## ViewDetailActivity.kt
 Recieves intent about the post from `BoardAdapter` and shows on layout.
 If the post has image, it gets image from firebase storage using image's reference. 
@@ -104,3 +106,8 @@ If it isn't, the button is activated and user can request writer for a friend.
 If already they are friend, user can start chats with writer.
 
 ## BoardWritingActivity.kt
+User can write post with image, and upload.
+There are three action bar menus.
+> If clicks `home`, is go back.    
+> If clicks `menu_image`, user can open gallery and select an image which user wants to upload.    
+> If clicks `menu_writing`, when title and content isn't empty, the post is uploaded.
