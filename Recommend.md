@@ -34,6 +34,7 @@ Finally. It returns `max_ctg` that has the highest similarity of user's keywords
 
 # Adding Category
 Get `max_ctg` to `bert_keyword` from function `keybert`.
+`bert_keyword = key_bert(uid, db, model_ST, model_W2V, category)`
 
 Update users list in firebase `fav > category(bert_keyword)`.
 
