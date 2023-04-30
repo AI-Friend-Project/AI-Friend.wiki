@@ -38,7 +38,7 @@ If it `isSuccessful` to join-in, run
 
 # Writing Board
 ## Tab2.kt
-It shows the board list about user's interests by `tab2Recyclerview` from `Tab2Adapter`.
+It shows the board list about user's interests on `tab2Recyclerview` from `Tab2Adapter`.
 ```kotlin
    ...binding.tab2Recyclerview.adapter = Tab2Adapter(requireContext(), itemList)
 ```
@@ -73,7 +73,7 @@ binding.btnViewMore.setOnClickListener{
 ```
 Run functions `getFavUsers()`, `joinFriendList(...)`, `exceptMyFriend(...)`, `makeUsersRecyclerView(...)` and `saveItemList(...)` to get users list who are not friend with this user.
 
-And shows users list by `mainUserRecyclerView` from `UserAdapter`
+And shows users list on `mainUserRecyclerView` from `UserAdapter`
 ```kotlin
 binding.mainUsersRecyclerView.adapter = UserAdapter(this, itemList)
 ```
@@ -81,5 +81,26 @@ binding.mainUsersRecyclerView.adapter = UserAdapter(this, itemList)
 If click `requestBtn`, run `request(email.toString())` to send request and `favDetailActivity.getFavUsers()` to update users list.
 
 ## BoardViewActivity.kt
+Recieve intent `favName`, it means name of the clicked board.
+Get posts from firestore `Board > favName > post`.
+They are shown on `moreBoardRecyclerView` from BoardAdapter`.
+```kotlin
+binding.moreBoardRecyclerView.adapter = BoardAdapter(this, itemSort)
+```
+### BoardAdpater.kt
+If user click item, puts information about that post to intent, and sends and calls `ViewDetailActivity` to open the post.
+```kotlin
+holder.itemView.setOnClickListener{
+            val intent = Intent(holder.itemView?.context, ViewDetailActivity::class.java)
+            intent.putExtra("title", itemList[position].title)
+            intent.putExtra("email", itemList[position].email)
+            intent.putExtra("name", itemList[position].name)
+            intent.putExtra("date", itemList[position].time)
+            intent.putExtra("content", itemList[position].content)
+            intent.putExtra("docId", itemList[position].docId)
+            intent.putExtra("favName", itemList[position].favName)
+            ContextCompat.startActivity(holder.itemView.context, intent, null)
+        }
+```
 
 ## BoardWritingActivity.kt
