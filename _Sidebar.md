@@ -22,7 +22,7 @@
 3. [Making Friend](https://github.com/AI-Friend-Project/AI-Friend/wiki/Other-Features#making-friend)
 4. [Notification](https://github.com/AI-Friend-Project/AI-Friend/wiki/Other-Features#notification)
 
-## Server
+## [Server](https://github.com/AI-Friend-Project/AI-Friend/wiki/Server)
 
 ## [Firebase](https://github.com/AI-Friend-Project/AI-Friend/wiki/Firebase)
 1. Starting Guide
