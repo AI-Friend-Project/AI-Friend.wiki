@@ -14,3 +14,5 @@ pip3 install soynlp
 ## Training Model
 
 ## Extract Category
+
+# Adding Category
