@@ -27,7 +27,7 @@ If it `isSuccessful` to join-in, run
 
 >`SetAI()` to create AI chat room,   
 `documentCreate(email)` to create user's document in `user` collection,   
-and `notiCreate(email)` to create user's `notification` collection in `user`.
+and `notiCreate(email)` to create `notofication` collection in `users > email`
 
 ***
 
