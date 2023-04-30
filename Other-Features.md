@@ -125,3 +125,7 @@ In `saveWriting()`, mapping data about the post.
 > Else, there is no need to save image.
  
 To save image in storage, get the post's docId and it is be image's reference in storage.
+
+# Making Friend
+
+# Notification
