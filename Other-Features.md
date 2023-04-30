@@ -48,7 +48,7 @@ holder.itemView.setOnClickListener{
 ```
 
 ## FavDeatailActivity.kt
-It shows board's main screen with recent 4 posts and users who can enter that board -it means that have same interest-.
+It shows board's main screen with recent 4 posts and users who can enter this board -it means that have same interest-.
 
 Save board's name to `favName` by intent.
 ```kotlin
