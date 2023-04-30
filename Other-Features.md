@@ -26,4 +26,10 @@ MyApplication.auth.createUserWithEmailAndPassword(email, password)
 ```
 Insert email and password, do email authentication. Then user can do log-in.
 
-If it `isSuccessful` to join-in, run `SetAI()` to create AI chat room, `documentCreate(email)` to create user's document in `user` collection, and `notiCreate(email)` to create user's `notification` collection in `user`.
+If it `isSuccessful` to join-in, run 
+
+>`SetAI()` to create AI chat room,
+
+>`documentCreate(email)` to create user's document in `user` collection,
+
+>and `notiCreate(email)` to create user's `notification` collection in `user`.
