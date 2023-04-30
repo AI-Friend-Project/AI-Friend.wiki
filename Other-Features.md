@@ -121,6 +121,7 @@ intent.setDataAndType(
 
 To save and upload the post, runs function `saveWriting()`.
 In `saveWriting()`, mapping data about the post.
-> If `binding.writingImage.drawable != null`, upload image to storage by `uploadImage(it.id)`.    
+> If `binding.writingImage.drawable != null`, runs `uploadImage(...)`.    
 > Else, there is no need to save image.
  
+To save image in storage, get the post's docId and it is be image's reference in storage.
