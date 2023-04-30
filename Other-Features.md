@@ -43,12 +43,12 @@ It shows the board list about user's interests by `tab2Recyclerview` from `Tab2A
    ...binding.tab2Recyclerview.adapter = Tab2Adapter(requireContext(), itemList)
 ```
 If user clicks recycler's item, go to `FavdetailActivity`, sending clicked board's name by intent.
+### Tab2Adapter.kt
 ```kotlin
-class Tab2Adapter(val context: Context, val itemList: List<FavData>):
-   ...holder.itemView.setOnClickListener{
-            var intent = Intent(holder.itemView?.context, FavdetailActivity::class.java)
-            intent.putExtra("favName", itemList[position].favName)
-            ContextCompat.startActivity(holder.itemView.context,intent,null)
+holder.itemView.setOnClickListener{
+        var intent = Intent(holder.itemView?.context, FavdetailActivity::class.java)
+        intent.putExtra("favName", itemList[position].favName)
+        ContextCompat.startActivity(holder.itemView.context,intent,null)
         }
 ```
 
