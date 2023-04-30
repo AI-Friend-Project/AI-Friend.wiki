@@ -18,7 +18,7 @@
 
 ## [Other Features](https://github.com/AI-Friend-Project/AI-Friend/wiki/Other-Features)
 1. [Join-in & Log-in](https://github.com/AI-Friend-Project/AI-Friend/wiki/Other-Features#join-in--log-in)
-2. Writing Board
+2. [Writing Board](https://github.com/AI-Friend-Project/AI-Friend/wiki/Other-Features#writing-board)
 3. Making Friend
 4. Notification
 
