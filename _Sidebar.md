@@ -1,4 +1,4 @@
-# AI Friend
+# [AI Frined](https://github.com/AI-Friend-Project/AI-Friend/wiki)
 1. AI Frined
 2. What is AI Friend?
 3. App flow
