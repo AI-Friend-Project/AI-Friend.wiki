@@ -20,3 +20,10 @@ MyApplication.auth.signInWithEmailAndPassword(email, password)
 > If fail task, user didn't join-in or insert incorrect email or password.
 
 ## JoinActivity.kt
+We use Firebase authentication system by user's email authentication.
+```kotlin
+MyApplication.auth.createUserWithEmailAndPassword(email, password)
+```
+Insert email and password, do email authentication. Then user can do log-in.
+
+If it `isSuccessful` to join-in, run `SetAI()` to create AI chat room, `documentCreate(email)` to create user's document in `user` collection, and `notiCreate(email)` to create user's `notification` collection in `user`.
