@@ -25,7 +25,7 @@ def key_bert(user_id, database, model_ST, model_W2V, category):
 
 > Third. Set cut-line score ``max_score = 0.79999`` to find the largest similarity above 0.8. The high score means it has large similarity.
 
-> Fourth. Calculate similarity using Word2Vec.
+> Fourth. Calculate similarity using `model_W2V`.
 
 > Finally. It returns the one word that has the highest similarity of user's keywords.
 
