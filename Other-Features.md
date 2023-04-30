@@ -71,6 +71,7 @@ binding.btnViewMore.setOnClickListener{
             startActivity(intent2)
         }
 ```
+Run functions `getFavUsers()`, `joinFriendList(...)`, `exceptMyFriend(...)`, `makeUsersRecyclerView(...)` and `saveItemList(...)` to get users list who are not friend with this user.
 
 ## BoardViewActivity.kt
 
