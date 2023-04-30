@@ -10,7 +10,7 @@ Install konlpy and soynlp
 pip3 install konlpy
 pip3 install soynlp
 ```
-
+Get _keyword_mmr_ to use.
 ```python
 def key_bert(user_id, database, model_ST, model_W2V, category)
 ...
