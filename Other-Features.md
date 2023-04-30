@@ -103,12 +103,7 @@ If the post has image, it gets image from firebase storage using image's referen
 ```kotlin
 val imgRef = MyApplication.storage.reference.child("images/${docId}.jpg")
 ```
-> If the post is that user's, the `addFriendBtn` isn't activated.
-
-> If it isn't, the button is activated and user can request writer for a friend.
-
->> Also, it shows different popup message when already request.
-
->> If already they are friend, user can start chats with writer.
+> If the post is that user's, the `addFriendBtn` isn't activated.   If it isn't, the button is activated and user can request writer for a friend.   
+>> Also, it shows different popup message when already request.   If already they are friend, user can start chats with writer.
 
 ## BoardWritingActivity.kt
