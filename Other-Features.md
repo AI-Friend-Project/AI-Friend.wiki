@@ -7,5 +7,10 @@ When running the app, check the user's login status and show the appropriate scr
 > If user is logged in, run `main()`
 
 ## LoginActivity.kt
+Type user's email and password.
+Check that it matches the stored in firestore.
+```kotlin
+MyApplication.auth.signInWithEmailAndPassword(email, password)
+```
 
 ## JoinActivity.kt
