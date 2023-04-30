@@ -10,6 +10,11 @@ Install konlpy and soynlp
 pip3 install konlpy
 pip3 install soynlp
 ```
+`KoGPT` calls `key_bert`
+```python
+def KoGPT(...):
+   bert_keyword = key_bert(uid, db, model_ST, model_W2V, category)
+```
 
 Get `keyword_mmr` to use.
 ```python
@@ -36,7 +41,8 @@ Finally. It returns `max_ctg` that has the highest similarity of user's keywords
 Get `max_ctg` to `bert_keyword` from function `key_bert`.
 
 ```python
-bert_keyword = key_bert(uid, db, model_ST, model_W2V, category)
+def KoGPT(...):
+   bert_keyword = key_bert(uid, db, model_ST, model_W2V, category)
 ```
 
 Update users list in firebase `fav > category(bert_keyword)`.
