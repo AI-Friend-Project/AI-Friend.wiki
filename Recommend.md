@@ -23,7 +23,7 @@ def key_bert(user_id, database, model_ST, model_W2V, category):
 
 > Second. Check the words are in the trained model.
 
-> Third. ``max_score = 0.79999`` Set the minimum score that considered similarity between the word and the category. The higher score has more similarity.
+> Third. Set cut-line score ``max_score = 0.79999`` to find the largest similarity above 0.8. The high score means it has large similarity.
 
 > Fourth. Calculate similarity using Word2Vec.
 
