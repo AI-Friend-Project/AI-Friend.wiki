@@ -10,5 +10,7 @@ pip3 install soynlp
 ```
 ## Dataset
 [주제별 텍스트 일상 대화 데이터](https://aihub.or.kr/aihubdata/data/view.do?currMenu=115&topMenu=100&aihubDataSe=realm&dataSetSn=543)
-## Learning Model
+
+## Training Model
+
 ## Extract Category
