@@ -5,12 +5,12 @@ Each user has an AI Chat document.
 |field|function|
 |---|---|
 |`check` (array)|related to read processing (1 : read, 2 : not read)|
-|`key` (string)|The name of the current document
-|`lastChat` (string)|last chat sent
-|`name` (array)| The names of the interlocutors
-|`time` (timeStamp)| The last time the chat was sent
-|`uid` (array)| the uid of the interlocutors
-|`Chats` (collection)|Conversations
+|`key` (string)|The name of the current document|
+|`lastChat` (string)|last chat sent|
+|`name` (array)| The names of the interlocutors|
+|`time` (timeStamp)| The last time the chat was sent|
+|`uid` (array)| the uid of the interlocutors|
+|`Chats` (collection)|Conversations|
 
 ___`Chats`___
 
