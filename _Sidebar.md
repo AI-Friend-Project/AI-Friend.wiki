@@ -25,7 +25,7 @@
 ## [Server](https://github.com/AI-Friend-Project/AI-Friend/wiki/Server)
 
 ## [Firebase](https://github.com/AI-Friend-Project/AI-Friend/wiki/Firebase)
-1. Starting Guide
+1. [Starting Guide](https://github.com/AI-Friend-Project/AI-Friend/wiki/Firebase#starting-giude)
 2. [AI chat](https://github.com/AI-Friend-Project/AI-Friend/wiki/Firebase#AI-chat)
 3. Board
 4. [ChatRoomList](https://github.com/AI-Friend-Project/AI-Friend/wiki/Firebase#chatroomlist)
