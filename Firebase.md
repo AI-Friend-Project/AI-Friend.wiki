@@ -25,3 +25,29 @@ Map one chat to one document.
 |`uid` (string)| sender's uid|
 
 ![image](https://user-images.githubusercontent.com/65584699/235419118-0edc358c-84ac-4cb0-b0bd-f89f6e1a8c66.png)
+
+# ChatRoomList
+___`ChatRoomList`___
+
+Chatting with Users
+
+Each user has an AI Chat document.
+|field|function|
+|---|---|
+|`check` (array)|related to read processing (1 : read, 2 : not read)|
+|`key` (string)|The name of the current document|
+|`lastChat` (string)|last chat sent|
+|`name` (array)| The names of the interlocutors|
+|`time` (timeStamp)| The last time the chat was sent|
+|`uid` (array)| the uid of the interlocutors|
+|`Chats` (collection)|Conversations|
+
+___`Chats`___
+
+Map one chat to one document.
+|field|function|
+|---|---|
+|`message` (string)|Chat content|
+|`name` (string)|Sender name  |
+|`time` (timeStamp)|The last time the chat was sent |
+|`uid` (string)| sender's uid|
