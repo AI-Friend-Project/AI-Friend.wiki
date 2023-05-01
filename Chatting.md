@@ -26,6 +26,11 @@ Socket Communication and Database Usage.
     ```
 5. Recommend a bulletin board of interest if it is determined that the conversation continues and the interests can be identified.
 
+The conversation will be updated in 'AiChatAdapter'. ( @/aifriend/recycler/AiChatAdapter.kt )
+```kotlin
+class AiChatAdapter : RecyclerView.Adapter<AiChatAdapter.ViewHolder>() { ... }
+```
+
 # with Friend
 Chat with real users. (this is done by requesting conversations with users you met on the bulletin board of interest)
 1. Send Chat
