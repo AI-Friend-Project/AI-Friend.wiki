@@ -31,7 +31,7 @@ and `notiCreate(email)` to create `notofication` collection in `users > email`
 
 ***
 
-# Writing Board
+# Writing Post
 ## Tab2.kt
 It shows the board list about user's interests on `tab2Recyclerview` from `Tab2Adapter`.
 ```kotlin
