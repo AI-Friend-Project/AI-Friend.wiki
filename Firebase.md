@@ -31,7 +31,6 @@ ___`ChatRoomList`___
 
 Chatting with Users
 
-Each user has an AI Chat document.
 |field|function|
 |---|---|
 |`check` (array)|related to read processing (1 : read, 2 : not read)|
