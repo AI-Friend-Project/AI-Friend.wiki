@@ -24,4 +24,4 @@ Map one chat to one document.
 |`time` (timeStamp)|The last time the chat was sent |
 |`uid` (string)| sender's uid|
 
-![image](https://user-images.githubusercontent.com/65584699/235417520-f836c61a-437a-409f-8db7-8f6510e75f7b.png)
+![image](https://user-images.githubusercontent.com/65584699/235419118-0edc358c-84ac-4cb0-b0bd-f89f6e1a8c66.png)
