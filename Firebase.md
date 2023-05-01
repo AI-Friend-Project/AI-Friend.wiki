@@ -25,7 +25,10 @@ Map one chat to one document.
 |`uid` (string)| sender's uid|
 
 ![image](https://user-images.githubusercontent.com/65584699/235419118-0edc358c-84ac-4cb0-b0bd-f89f6e1a8c66.png)
+---
+# Board
 
+---
 # ChatRoomList
 ___`ChatRoomList`___
 
@@ -50,3 +53,14 @@ Map one chat to one document.
 |`name` (string)|Sender name  |
 |`time` (timeStamp)|The last time the chat was sent |
 |`uid` (string)| sender's uid|
+
+
+---
+# fav
+
+---
+
+---
+# user
+
+---
