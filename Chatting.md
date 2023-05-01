@@ -20,7 +20,7 @@ Socket Communication and Database Usage.
 	- AI has a delay in answering like a real friend.
 4. Answer notification.
 	- Using cloud messaging services
-	- ChatRommActivity.kt
+	- ChatRoomActivity.kt
 	```kotlin
     fun sendPostToFCM(destinationUid: String, myUid: String, pTitle: String?, pMessage: String?) { ... }
     ```
