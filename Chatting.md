@@ -2,15 +2,13 @@
 
 
 
----
+# with AI
 * ___Default Layout___<br>
 Ai Chat rooms are fixed at the top, and users and chats are listed chronologically below them.
 
-
 * ___When we first started___<br>
-Only ai chat room exists. So, You can chat with AI.
-
-# with AI
+Only ai chat room exists. So, You can chat with AI.<br>
+<br>
 Socket Communication and Database Usage.
 
 1. Send Chat
@@ -32,6 +30,12 @@ class AiChatAdapter : RecyclerView.Adapter<AiChatAdapter.ViewHolder>() { ... }
 ```
 
 # with Friend
+* ___Default Layout___<br>
+Ai Chat rooms are fixed at the top, and users and chats are listed chronologically below them.
+
+* ___When we first started___<br>
+Only ai chat room exists. So, You can chat with AI.<br>
+<br>
 Chat with real users. (this is done by requesting conversations with users you met on the bulletin board of interest)
 1. Send Chat
 2. Save Database
