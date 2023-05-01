@@ -22,7 +22,7 @@ Socket Communication and Database Usage.
 	- Using cloud messaging services
 	- ChatRommActivity.kt
 	```kotlin
-    sendPostToFCM(destinationUid: String, myUid: String, pTitle: String?, pMessage: String?) { ... }
+    fun sendPostToFCM(destinationUid: String, myUid: String, pTitle: String?, pMessage: String?) { ... }
     ```
 5. Recommend a bulletin board of interest if it is determined that the conversation continues and the interests can be identified.
 
