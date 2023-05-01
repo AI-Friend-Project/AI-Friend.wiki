@@ -1,4 +1,27 @@
 # KeyBERT
+- Minimize redundancy and maximize diversity of results in text summarization tasks.
+- Select the keyword/keyphrase that is most similar to the document. Then select new candidates repeatedly that are similar to the document and are not similar to the already selected keyword/keyphrase
+
+## Starting Guide
+Install `requirements.txt`
+
+```
+pip install -r requirements.txt
+```
+
+## Main Function
+```python
+def key_bert(user_id, database, model_ST, model_W2V, category):
+```
+
+## Sub Function
+- The higher the Diversity, the more various keywords are extracted.
+
+```python
+def mmr(doc_embedding, candidate_embeddings, words, top_n, diversity):
+```
+
+
 
 ***
 
