@@ -26,8 +26,8 @@
 
 ## [Firebase](https://github.com/AI-Friend-Project/AI-Friend/wiki/Firebase)
 1. Starting Guide
-2. AI chat
+2. [AI chat](https://github.com/AI-Friend-Project/AI-Friend/wiki/Firebase#AI-chat)
 3. Board
-4. ChatRoomList
+4. [ChatRoomList](https://github.com/AI-Friend-Project/AI-Friend/wiki/Firebase#chatroomlist)
 5. fav
 6. user
