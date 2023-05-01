@@ -1,6 +1,8 @@
 # Giude
 
 # Ai Chat
+___`AIChat`___
+
 Each user has an AI Chat document.
 |field|function|
 |---|---|
