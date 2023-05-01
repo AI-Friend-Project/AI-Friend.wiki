@@ -1,5 +1,29 @@
 # GPT-2
 
+
+
+---
+* ___Default Layout___<br>
+Ai Chat rooms are fixed at the top, and users and chats are listed chronologically below them.
+
+
+* ___When we first started___<br>
+Only ai chat room exists. So, You can chat with AI.
+
 # with AI
+Socket Communication and Database Usage.
+
+1. 1. Send Chat
+2. Communicate with servers and store databases
+3. Extract AI answers
+	- It prevents you from sending continuous chats.
+	- AI has a delay in answering like a real friend.
+4. Answer notification.
+	- Using cloud messaging services
+	- ChatRommActivity.kt
+	```kotlin
+    sendPostToFCM(destinationUid: String, myUid: String, pTitle: String?, pMessage: String?) { ... }
+    ```
+5. Recommend a bulletin board of interest if it is determined that the conversation continues and the interests can be identified.
 
 # with Friend
