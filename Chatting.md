@@ -27,3 +27,8 @@ Socket Communication and Database Usage.
 5. Recommend a bulletin board of interest if it is determined that the conversation continues and the interests can be identified.
 
 # with Friend
+Chat with real users. (this is done by requesting conversations with users you met on the bulletin board of interest)
+1. Send Chat
+2. Save Database
+3. Check the other party
+4. Answer notification
