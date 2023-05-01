@@ -13,7 +13,7 @@ Only ai chat room exists. So, You can chat with AI.
 # with AI
 Socket Communication and Database Usage.
 
-1. 1. Send Chat
+1. Send Chat
 2. Communicate with servers and store databases
 3. Extract AI answers
 	- It prevents you from sending continuous chats.
