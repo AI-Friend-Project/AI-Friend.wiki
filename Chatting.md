@@ -37,3 +37,8 @@ Chat with real users. (this is done by requesting conversations with users you m
 2. Save Database
 3. Check and reply to the other person's chat.
 4. Answer notification
+
+The conversation will be updated in `ChatAdapter`. ( @/aifriend/recycler/ChatAdapter.kt )
+```kotlin
+class ChatAdapter: RecyclerView.Adapter<ChatAdapter.ViewHolder>() { ... }
+```
