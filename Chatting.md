@@ -30,5 +30,5 @@ Socket Communication and Database Usage.
 Chat with real users. (this is done by requesting conversations with users you met on the bulletin board of interest)
 1. Send Chat
 2. Save Database
-3. Check the other party
+3. Check and reply to the other person's chat.
 4. Answer notification
