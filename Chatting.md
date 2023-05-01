@@ -37,6 +37,7 @@ Ai Chat rooms are fixed at the top, and users and chats are listed chronological
 Only ai chat room exists. So, You can chat with AI.<br>
 <br>
 Chat with real users. (this is done by requesting conversations with users you met on the bulletin board of interest)
+
 1. Send Chat
 2. Save Database
 3. Check and reply to the other person's chat.
