@@ -16,7 +16,7 @@ def key_bert(user_id, database, model_ST, model_W2V, category):
 
 ## Sub Function
 - The higher the Diversity, the more various keywords are extracted.
-
+- `top_n` : Number of keywords to be extracted
 ```python
 def mmr(doc_embedding, candidate_embeddings, words, top_n, diversity):
 ```
