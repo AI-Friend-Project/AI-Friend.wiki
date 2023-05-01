@@ -12,7 +12,7 @@
 3. [with Friends](https://github.com/AI-Friend-Project/AI-Friend/wiki/Chatting#with-friends)
 
 ## [Recommend](https://github.com/AI-Friend-Project/AI-Friend/wiki/Recommend)
-1. KeyBERT
+1. [KeyBERT](https://github.com/AI-Friend-Project/AI-Friend/wiki/Recommend#keybert)
 2. [Word2Vec](https://github.com/AI-Friend-Project/AI-Friend/wiki/Recommend#word2vec)
 3. [Adding Category](https://github.com/AI-Friend-Project/AI-Friend/wiki/Recommend#adding-category)
 
