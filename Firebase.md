@@ -27,7 +27,7 @@ Map one chat to one document.
 ![image](https://user-images.githubusercontent.com/65584699/235419118-0edc358c-84ac-4cb0-b0bd-f89f6e1a8c66.png)
 ---
 # Board
-About posts in each categories.
+About posts in each categories.   
 `post`
 |field|function|
 |---|---|
