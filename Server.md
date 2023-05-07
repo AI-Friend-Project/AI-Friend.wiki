@@ -35,4 +35,23 @@ It preprocesses data, Kogpt2 can be fine-tuned to AIFriend usage.
 At this time, `exceptions` are processed so that `certain words` such as `politics/ideologies` are not learned for a document, but you can also modify the project file directly to make better exceptions.
 ***
 ### 3. Using pretrained weight
-Use the `Word2Vec pretrained model` for extracting interest categories[(download link)]
+- Use the `Word2Vec pretrained model` for extracting interest categories[(download link)](https://drive.google.com/file/d/1IFR9lOlI6cGEh5qvHXpZUZiEjxYNaNFd/view?usp=share_link)
+
+![image](https://user-images.githubusercontent.com/106819072/236671690-f13a4997-c54c-4f89-aeb2-6ff403d07b05.png)
+
+Place the files to `(Project folder)/core/AIfriend/Keybert/`
+- Use the `kogpt2 pre-trained model` provided by SKT (provided by `transformers` library)
+
+- The pretrained weight file of the AI friend that we used in the project[(download link)](https://drive.google.com/file/d/18QUTlPGYHU2YTluTbt-XOoWI034HGHv-/view?usp=share_link)   
+(Please note that the `model weight` may have learned the `bias or incorrect knowledge` of the data)
+***
+### 4. Train the model
+In `(Project folder)/train/run_auto_regressive.py` code, Check the `path` that exists at the top, set it correctly, and run it.
+
+Automatically load the `skt pre-trained kogpt2 model` and training with preprocessed data.
+
+`Hyperparameters` such as `learning rate` and `epoch` can be adjusted as you want.
+
+
+***
+### 5. Validate the model
