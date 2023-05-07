@@ -28,15 +28,16 @@ Map one chat to one document.
 ---
 # Board
 About posts in each categories.   
-`post`
+___`post`___
+Posting information
 |field|function|
 |---|---|
-|`content`(string)|post's content|
-|`email`(string)|writer's email|
-|`favName`(string)|name of the category|
-|`name`(string)|user's name|
-|`time`(string)|writing time|
-|`title`(string)|post's title|
+|`content` (string)|post's content|
+|`email` (string)|writer's email|
+|`favName` (string)|name of the category|
+|`name` (string)|user's name|
+|`time` (string)|writing time|
+|`title` (string)|post's title|
 
 ---
 # ChatRoomList
