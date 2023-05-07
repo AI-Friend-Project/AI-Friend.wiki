@@ -1,5 +1,5 @@
 # Starting Giude
-
+---
 # Ai Chat
 ___`AIChat`___
 
@@ -76,7 +76,7 @@ ___`fav`___
 |---|---|
 |`favName` (string)|name of category|
 |`users` (array)|list of users who belong the category|
----
+
 
 ---
 # user
