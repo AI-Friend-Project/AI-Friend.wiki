@@ -29,6 +29,7 @@ Map one chat to one document.
 # Board   
 In Board collection, there are categories which were set by us like `AI친구`, `강아지` etc.   
 ```Example: Board > AI친구 > post```   
+
 ___`post`___   
 About posts in each categories.
 |field|function|
