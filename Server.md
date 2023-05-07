@@ -51,7 +51,5 @@ In `(Project folder)/train/run_auto_regressive.py` code, Check the `path` that e
 Automatically load the `skt pre-trained kogpt2 model` and training with preprocessed data.
 
 `Hyperparameters` such as `learning rate` and `epoch` can be adjusted as you want.
-
-
 ***
 ### 5. Validate the model
