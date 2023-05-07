@@ -71,7 +71,7 @@ Map one chat to one document.
 ---
 # fav
 About categories and the user who belong.   
-`fav`
+___`fav`___
 |field|function|
 |---|---|
 |`favName` (string)|name of category|
@@ -80,5 +80,13 @@ About categories and the user who belong.
 
 ---
 # user
+User's information
 
+___`user`___
+
+|field|function|
+|---|---|
+|`email` (string)|the user's email|
+|`frineds` (array)|user's friends list|
+|`request` (array)|requests of being friend|
 ---
