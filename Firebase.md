@@ -86,7 +86,15 @@ ___`user`___
 
 |field|function|
 |---|---|
+|`notification` (collection)|notifications|
 |`email` (string)|the user's email|
 |`frineds` (array)|user's friends list|
 |`request` (array)|requests of being friend|
+
+___`notification`___
+|field|function|
+|---|---|
+|`content` (string)|content of notification|
+|`time` (string)|announce time|
+|`type` (string)|notification's type, system or request|
 ---
