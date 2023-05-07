@@ -26,7 +26,7 @@
 
 ## [Firebase](https://github.com/AI-Friend-Project/AI-Friend/wiki/Firebase)
 1. [AI chat](https://github.com/AI-Friend-Project/AI-Friend/wiki/Firebase#AI-chat)
-2. Board
+2. [Board](https://github.com/AI-Friend-Project/AI-Friend/wiki/Firebase#board)
 3. [ChatRoomList](https://github.com/AI-Friend-Project/AI-Friend/wiki/Firebase#chatroomlist)
-4. fav
-5. user
+4. [fav](https://github.com/AI-Friend-Project/AI-Friend/wiki/Firebase#fav)
+5. [user](https://github.com/AI-Friend-Project/AI-Friend/wiki/Firebase#user)
