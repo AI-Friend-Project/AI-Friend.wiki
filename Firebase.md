@@ -25,6 +25,7 @@ Map one chat to one document.
 |`uid` (string)| sender's uid|
 
 ![image](https://user-images.githubusercontent.com/65584699/235419118-0edc358c-84ac-4cb0-b0bd-f89f6e1a8c66.png)
+
 ---
 # Board   
 In Board collection, there are categories which were set by us like `AI친구`, `강아지` etc.   
