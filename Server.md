@@ -1,5 +1,3 @@
-# Server
-
 # KoGPT
 - key model for chatbots that generate answers to users' chats
 
