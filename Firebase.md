@@ -30,6 +30,7 @@ Map one chat to one document.
 About posts in each categories.
 `post`
 |field|function|
+|---|---|
 |`content`(string)|post's content|
 |`email`(string)|writer's email|
 |`favName`(string)|name of the category|
