@@ -27,6 +27,15 @@ Map one chat to one document.
 ![image](https://user-images.githubusercontent.com/65584699/235419118-0edc358c-84ac-4cb0-b0bd-f89f6e1a8c66.png)
 ---
 # Board
+About posts in each categories.
+`post`
+|field|function|
+|`content`(string)|post's content|
+|`email`(string)|writer's email|
+|`favName`(string)|name of the category|
+|`name`(string)|user's name|
+|`time`(string)|writing time|
+|`title`(string)|post's title|
 
 ---
 # ChatRoomList
