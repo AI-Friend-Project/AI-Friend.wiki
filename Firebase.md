@@ -70,7 +70,12 @@ Map one chat to one document.
 
 ---
 # fav
-
+About categories and the user who belong.   
+`fav`
+|field|function|
+|---|---|
+|`favName` (string)|name of category|
+|`users` (array)|list of users who belong the category|
 ---
 
 ---
