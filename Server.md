@@ -23,7 +23,7 @@ If you proceed in the same environment as the project, you only need to use `Kak
 
 If necessary, you can proceed with the learning by using additional refining.
 
-![image](https://user-images.githubusercontent.com/106819072/236670473-f535c012-8525-48ba-8be2-395b11778ada.png)
+![image](https://user-images.githubusercontent.com/106819072/236674042-d85fd090-4702-418a-b140-80f642c48b6f.png)
 
 `(Project folder)/data/kakao` - Place the prepared `KAKAO.txt` files (Collect all the txt files in the `/data/kakao/`)
 ***
