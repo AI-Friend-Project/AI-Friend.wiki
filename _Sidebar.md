@@ -1,8 +1,8 @@
 # [AI Frined](https://github.com/AI-Friend-Project/AI-Friend/wiki)
 1. [AI Frined](https://github.com/AI-Friend-Project/AI-Friend/wiki#ai-friend)
-2. What is AI Friend?
-3. App flow
-4. Key features
+2. [What is AI Friend?](https://github.com/AI-Friend-Project/AI-Friend/wiki#what-is-ai-friend)
+3. [App flow](https://github.com/AI-Friend-Project/AI-Friend/wiki#app-flow)
+4. [Key features](https://github.com/AI-Friend-Project/AI-Friend/wiki#key-features)
 5. Marketing
 
 # Guide & API Documentation
