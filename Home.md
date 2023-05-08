@@ -14,6 +14,15 @@ An application that identifies users' interests while talking to chatbots and ma
  -->
 <img width="700" alt="image" src="https://user-images.githubusercontent.com/65584699/207602835-d74f978b-9ee3-4484-9960-96c44b522a23.png">
 
+<details><summary>System Architecture</summary>
+<p>
+
+<img width="700" alt="image" src="https://user-images.githubusercontent.com/65584699/207621532-65b62380-c6f1-4331-ac4e-b97095ea3bdb.png">
+
+</p>
+</details>
+
+
 # Key Features
 1. You can chat with AI.
 2. AI identifies interests through chatting and introduces users with the same interests.
