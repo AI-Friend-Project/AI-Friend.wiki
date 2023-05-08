@@ -1,4 +1,4 @@
-# KoGPT
+# KoGPT2
 - Key model for chatbots that generate answers to users' chats
 
 ## Baseline & Dataset
