@@ -24,6 +24,7 @@
 
 ## [Server](https://github.com/AI-Friend-Project/AI-Friend/wiki/Server)
 1. [Train the KoGPT](https://github.com/AI-Friend-Project/AI-Friend/wiki/Server#kogpt)
+2. [Server demo API](https://github.com/AI-Friend-Project/AI-Friend/wiki/Server#server-with-firestoredb)
 
 ## [Firebase](https://github.com/AI-Friend-Project/AI-Friend/wiki/Firebase)
 1. [AI chat](https://github.com/AI-Friend-Project/AI-Friend/wiki/Firebase#AI-chat)
