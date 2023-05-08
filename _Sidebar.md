@@ -7,9 +7,8 @@
 
 # Guide & API Documentation
 ## [Chatting](https://github.com/AI-Friend-Project/AI-Friend/wiki/Chatting)
-1. GPT-2
-2. [with AI](https://github.com/AI-Friend-Project/AI-Friend/wiki/Chatting#with-ai)
-3. [with Friends](https://github.com/AI-Friend-Project/AI-Friend/wiki/Chatting#with-friends)
+1. [with AI](https://github.com/AI-Friend-Project/AI-Friend/wiki/Chatting#with-ai)
+2. [with Friends](https://github.com/AI-Friend-Project/AI-Friend/wiki/Chatting#with-friends)
 
 ## [Recommend](https://github.com/AI-Friend-Project/AI-Friend/wiki/Recommend)
 1. [KeyBERT](https://github.com/AI-Friend-Project/AI-Friend/wiki/Recommend#keybert)
