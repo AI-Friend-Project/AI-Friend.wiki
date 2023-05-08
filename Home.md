@@ -4,6 +4,7 @@
 An application that identifies users' interests while talking to chatbots and matches people with similar interests.
 
 _AI-Friend can_
+
 __be a good friend for people who lonely and have difficulty in relationships.__
 
 __help users easily make new relationships with analysis and expansion.__
