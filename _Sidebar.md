@@ -23,6 +23,7 @@
 4. [Notification](https://github.com/AI-Friend-Project/AI-Friend/wiki/Other-Features#notification)
 
 ## [Server](https://github.com/AI-Friend-Project/AI-Friend/wiki/Server)
+1. [Train the KoGPT](https://github.com/AI-Friend-Project/AI-Friend/wiki/Server#kogpt)
 
 ## [Firebase](https://github.com/AI-Friend-Project/AI-Friend/wiki/Firebase)
 1. [AI chat](https://github.com/AI-Friend-Project/AI-Friend/wiki/Firebase#AI-chat)
