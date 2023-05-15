@@ -29,6 +29,54 @@ __help users easily make new relationships with analysis and expansion.__
 2. AI identifies interests through chatting and introduces users with the same interests.
 
 
+# Marketing
+
+**SWOT Analysis**
+
+**Strengths**
+
+   * **Special about us**
+
+   We applied artificial intelligence technologies such as GPT-2, KeyBERT, and Word2Vec.
+   
+   * **What do target prospects like about our organization?**
+
+   Target potential customers are people who are tired of real human relationships but 
+   need someone to talk to online, and what they like about our organization is that 
+   people with interests such as being able to talk to AI, not face-to-face.
+
+
+**Weakness**
+
+   * **What is not up to our expectations?**
+
+   There are cases where AI cannot talk to you first and AI's answer to the question is 
+   wrong.
+
+
+**Opportunities**
+
+   * **How to improve weaknesses**
+
+   Use a model that can make the answer to the user’s words more natural. Program AI to 
+   talk to first
+
+   * **What is our goal?**
+   
+   Gathering AI Friend users.
+
+
+**Threats**
+
+   * **New market trend**
+   
+   Due to COVID-19, about 80% of the respondents have become familiar with non-face-to- 
+   face services and are willing to use them in the future, so non-face-to-face services 
+   will become a new market trend.
+   
+
+
+
 - Chat with AI
 <img width="400" alt="image" src="https://user-images.githubusercontent.com/65584699/207515482-cd0a6a60-05bf-4111-b4a9-406f2c3b5626.png">
 
