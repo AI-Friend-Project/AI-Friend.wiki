@@ -28,6 +28,12 @@ __help users easily make new relationships with analysis and expansion.__
 1. You can chat with AI.
 2. AI identifies interests through chatting and introduces users with the same interests.
 
+- Chat with AI
+<img width="400" alt="image" src="https://user-images.githubusercontent.com/65584699/207515482-cd0a6a60-05bf-4111-b4a9-406f2c3b5626.png">
+
+- Identify and recommend interests
+<img width="400" alt="image" src="https://user-images.githubusercontent.com/65584699/207515865-80195b02-4503-4101-abd7-556f33781532.png">
+
 
 # Marketing
 
@@ -126,10 +132,3 @@ __help users easily make new relationships with analysis and expansion.__
 
 
    Promote that there are categories of the most mentioned words.
-
-
-- Chat with AI
-<img width="400" alt="image" src="https://user-images.githubusercontent.com/65584699/207515482-cd0a6a60-05bf-4111-b4a9-406f2c3b5626.png">
-
-- Identify and recommend interests
-<img width="400" alt="image" src="https://user-images.githubusercontent.com/65584699/207515865-80195b02-4503-4101-abd7-556f33781532.png">
