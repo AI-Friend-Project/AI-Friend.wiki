@@ -3,7 +3,7 @@
 2. [What is AI Friend?](https://github.com/AI-Friend-Project/AI-Friend/wiki#what-is-ai-friend)
 3. [App flow](https://github.com/AI-Friend-Project/AI-Friend/wiki#app-flow)
 4. [Key features](https://github.com/AI-Friend-Project/AI-Friend/wiki#key-features)
-5. Marketing
+5. [Marketing](https://github.com/AI-Friend-Project/AI-Friend/wiki#Marketing)
 
 # Guide & API Documentation
 ## [Chatting](https://github.com/AI-Friend-Project/AI-Friend/wiki/Chatting)
