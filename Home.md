@@ -94,17 +94,18 @@ __help users easily make new relationships with analysis and expansion.__
    * **Market size**
 
    
-![image](https://github.com/AI-Friend-Project/AI-Friend/assets/108567225/63003811-2f44-4227-837f-5a5445f91ddf)
+   ![image](https://github.com/AI-Friend-Project/AI-Friend/assets/108567225/63003811-2f44-4227-837f-5a5445f91ddf)
 
-More than 80% of people in their 20s, 30s, and 40s said they had heard of chatbots.
+   More than 80% of people in their 20s, 30s, and 40s said they had heard of chatbots.
 
-![image](https://github.com/AI-Friend-Project/AI-Friend/assets/108567225/2bc75e73-8655-49bc-b5c3-33e4b033df78)
+   ![image](https://github.com/AI-Friend-Project/AI-Friend/assets/108567225/2bc75e73-8655-49bc-b5c3-33e4b033df78)
 
-More than half of all age groups are willing to recommend the use of chatbot services, and younger age groups have higher scores on chatbot service recommendations.
+   More than half of all age groups are willing to recommend the use of chatbot services, and younger age groups have higher scores on chatbot 
+   service recommendations.
 
 
-The perception of chatbots varies among groups in their 20s, 30s, and 40s
-Group the market into 20s, 30s and 40s. 
+   The perception of chatbots varies among groups in their 20s, 30s, and 40s
+   Group the market into 20s, 30s and 40s. 
 
 
 
@@ -121,10 +122,10 @@ Group the market into 20s, 30s and 40s.
    * **Gathering strategies for selected targeting**
 
    
-![image](https://github.com/AI-Friend-Project/AI-Friend/assets/108567225/330cdbab-4adf-49e2-a250-50fc17551f7c)
+   ![image](https://github.com/AI-Friend-Project/AI-Friend/assets/108567225/330cdbab-4adf-49e2-a250-50fc17551f7c)
 
 
-Promote that there are categories of the most mentioned words.
+   Promote that there are categories of the most mentioned words.
 
 
 - Chat with AI
