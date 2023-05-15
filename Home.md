@@ -33,6 +33,7 @@ __help users easily make new relationships with analysis and expansion.__
 
 **SWOT Analysis**
 
+
 **Strengths**
 
    * **Special about us**
@@ -46,12 +47,14 @@ __help users easily make new relationships with analysis and expansion.__
    people with interests such as being able to talk to AI, not face-to-face.
 
 
+
 **Weakness**
 
    * **What is not up to our expectations?**
 
    There are cases where AI cannot talk to you first and AI's answer to the question is 
    wrong.
+
 
 
 **Opportunities**
@@ -64,6 +67,7 @@ __help users easily make new relationships with analysis and expansion.__
    * **What is our goal?**
    
    Gathering AI Friend users.
+
 
 
 **Threats**
