@@ -34,6 +34,7 @@ __help users easily make new relationships with analysis and expansion.__
 **SWOT Analysis**
 
 
+
 **Strengths**
 
    * **Special about us**
@@ -74,11 +75,56 @@ __help users easily make new relationships with analysis and expansion.__
 
    * **New market trend**
    
+   ![image](https://github.com/AI-Friend-Project/AI-Friend/assets/108567225/3008a16c-e4d9-439e-b0c2-98d5ea5dd4e7)
+
    Due to COVID-19, about 80% of the respondents have become familiar with non-face-to- 
    face services and are willing to use them in the future, so non-face-to-face services 
    will become a new market trend.
+
+   * **What do our competitors do better than us?**
+
+   Iruda and Chat-GPT make answers more context-sensitive than AI friends
    
 
+
+**STP Strategy**
+
+**Segmentation**
+
+   * **Market size**
+
+   
+![image](https://github.com/AI-Friend-Project/AI-Friend/assets/108567225/63003811-2f44-4227-837f-5a5445f91ddf)
+
+More than 80% of people in their 20s, 30s, and 40s said they had heard of chatbots.
+
+![image](https://github.com/AI-Friend-Project/AI-Friend/assets/108567225/2bc75e73-8655-49bc-b5c3-33e4b033df78)
+
+More than half of all age groups are willing to recommend the use of chatbot services, and younger age groups have higher scores on chatbot service recommendations.
+
+
+The perception of chatbots varies among groups in their 20s, 30s, and 40s
+Group the market into 20s, 30s and 40s. 
+
+
+
+**Targeting**
+
+   * **Setting the appropriate target group for the service**
+
+   Target is those in their 20s who were most willing to recommend chatbots.
+
+
+
+**Positioning**
+
+   * **Gathering strategies for selected targeting**
+
+   
+![image](https://github.com/AI-Friend-Project/AI-Friend/assets/108567225/330cdbab-4adf-49e2-a250-50fc17551f7c)
+
+
+Promote that there are categories of the most mentioned words.
 
 
 - Chat with AI
