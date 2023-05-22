@@ -35,9 +35,9 @@ Install konlpy and soynlp
 pip3 install konlpy
 pip3 install soynlp
 ```
-`KoGPT` calls `key_bert`
+`category_connect` calls `key_bert`
 ```python
-def KoGPT(...):
+def category_connect(...):
    bert_keyword = key_bert(uid, db, model_ST, model_W2V, category)
 ```
 
@@ -68,7 +68,7 @@ Finally. It returns `max_ctg` that has the highest similarity of user's keywords
 Get `max_ctg` to `bert_keyword` from function `key_bert`.
 
 ```python
-def KoGPT(...):
+def category_connect(...):
    bert_keyword = key_bert(uid, db, model_ST, model_W2V, category)
 ```
 
